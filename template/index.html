@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Team Availability Tracker</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header class="header">
+            <div>
+                <h1>Team Availability Tracker</h1>
+                <p>Manage your team members and their availability.</p>
+            </div>
+        </header>
+
+        <section class="dashboard">
+
+            <div class="count-box">
+                <h3>Available Members</h3>
+                <div id="availableCount">Loading...</div>
+            </div>
+
+            <div class="count-box">
+                <h3>Total Team Members</h3>
+                <div id="totalCount">Loading...</div>
+            </div>
+
+        </section>
+
+        <h2 class="section-title">Team Members</h2>
+
+        <div id="memberContainer" class="member-container">
+
+            <p>Loading team members...</p>
+
+        </div>
+
+        <div id="message" class="message"></div>
+
+        <footer>
+            <p>Team Availability Tracker | Python Flask Project</p>
+        </footer>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
